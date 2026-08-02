@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+::selection {
+  background: #8fd14f55;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2e22 transparent;
+}
